@@ -1,81 +1,103 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!--     <title> Predictive Maintenance for Industrial Equipment</title> -->
-</head>
-<body>
+# Machine Buddy – Predictive Maintenance for Industrial Equipment
 
-<h1> Predictive Maintenance for Industrial Equipment</h1>
+## Project Overview
+Machine Buddy is a predictive maintenance solution for industrial equipment built using machine learning techniques to predict equipment failures and maintenance requirements in advance. The project was developed during the 3-day **Hack Celestia Hackathon** at :contentReference[oaicite:0]{index=0}, where the focus was on creating an intelligent system capable of reducing downtime through proactive maintenance scheduling.
 
-<h2>Project Overview</h2>
-<p>AI Kavach is a predictive maintenance solution developed for industrial equipment utilizing machine learning techniques. The project aims to predict equipment failures and maintenance needs in advance, enabling proactive maintenance scheduling and minimizing downtime. This project was developed as part of the IEEE CS SPIT AERAVAT 1.0 AI Hackathon, where it won 1st prize in the machine learning domain.</p>
+The system combines machine learning models with a full-stack interactive web application to provide real-time monitoring, Remaining Useful Life (RUL) prediction, maintenance alerts, and scheduling support for industrial environments.
 
-<h2>Problem Statement</h2>
-<p>Predictive Maintenance for Industrial Equipment Using Machine Learning.</p>
+---
 
-<h2>Objectives</h2>
-<ul>
-    <li>Develop a predictive maintenance solution for industrial equipment.</li>
-    <li>Predict equipment failures and maintenance needs in advance.</li>
-    <li>Enable proactive maintenance scheduling to minimize downtime.</li>
-</ul>
+## Problem Statement
+**Predictive Maintenance for Industrial Equipment Using Machine Learning**
 
-<h2>Dataset Source</h2>
-<p>The dataset used for this project is sourced from NASA CMAPSS Jet Engine Simulated Data. It consists of multiple multivariate time series, each representing data from a different engine in a fleet of engines of the same type.</p>
+---
 
-<h2>Data Preprocessing</h2>
-<ul>
-    <li>Feature Reduction</li>
-    <li>Handling Missing Values</li>
-    <li>Applying Min-Max Scaler</li>
-</ul>
+## Objectives
+- Develop a predictive maintenance solution for industrial equipment.
+- Predict equipment failures and maintenance needs in advance.
+- Enable proactive maintenance scheduling to minimize downtime.
 
-<h2>Model Training (RUL Prediction)</h2>
-<ul>
-    <li>XG Boost</li>
-    <li>Random Forest Regressor</li>
-    <li>Decision Tree Regressor</li>
-</ul>
+---
 
-<h2>React Interactive Web App Features</h2>
-<ul>
-    <li>User Authentication and Access Control</li>
-    <li>Real-time Sensor Data Visualization and RUL Prediction</li>
-    <li>Alerting and Notification System through Web Browser and Telegram</li>
-    <li>Maintenance Scheduling through Personalized Calendar</li>
-    <li>Static Plots and Dashboard</li>
-    <li>Feedback and Reporting</li>
-</ul>
+## Dataset Source
+The dataset used for this project is the **NASA CMAPSS Jet Engine Simulated Dataset**.  
+It contains multiple multivariate time-series datasets, where each series represents sensor readings from different engines operating under varying conditions.
 
-<h2>Technology Stack</h2>
-<ul>
-    <li>React.js</li>
-    <li>Flask</li>
-    <li>MongoDB</li>
-    <li>Node.js</li>
-    <li>Telegram</li>
-    <li>React Chart.js</li>
-</ul>
+---
 
-<h2>Model Performance</h2>
-<p>XG Boost achieved the highest R2 score of 0.65, indicating strong predictive capability.</p>
+## Data Preprocessing
+The following preprocessing techniques were applied before model training:
 
-<h2>Conclusion</h2>
-<ul>
-    <li>XG Boost demonstrated the highest predictive capability.</li>
-    <li>The React Interactive Web App offers comprehensive features for real-time monitoring, prediction, scheduling, and notification.</li>
-    <li>Continuous refinement and integration of user feedback enhance the predictive maintenance system for industrial applications.</li>
-</ul>
+- Feature Reduction
+- Handling Missing Values
+- Min-Max Scaling
 
-<p>For more details, refer to the respective folders in the repository.</p>
+---
 
-<hr>
+## Model Training (RUL Prediction)
+The following machine learning models were trained for Remaining Useful Life (RUL) prediction:
 
+- XGBoost Regressor
+- Random Forest Regressor
+- Decision Tree Regressor
 
+---
 
-<p><em>Note:</em> Please find the detailed code, documentation, and results in the repository. Contributions and feedback are welcomed.</p>
+## Interactive Web Application Features
 
-</body>
-</html>
+### Real-Time Monitoring & Prediction
+- Real-time sensor data visualization
+- Remaining Useful Life (RUL) prediction dashboard
+
+### User Management
+- User authentication and access control
+
+### Alerts & Notifications
+- Browser-based alerts
+- Telegram notification integration
+
+### Maintenance Scheduling
+- Personalized maintenance calendar
+- Maintenance planning and tracking
+
+### Analytics & Reporting
+- Static plots and performance dashboards
+- Feedback and reporting system
+
+---
+
+## Technology Stack
+- React.js
+- Flask
+- Node.js
+- MongoDB
+- Telegram Bot API
+- React Chart.js
+
+---
+
+## Model Performance
+Among all trained models, **XGBoost** achieved the best performance with an **R² Score of 0.65**, demonstrating strong predictive capability for industrial maintenance forecasting.
+
+---
+
+## Conclusion
+- XGBoost delivered the highest predictive accuracy among the tested models.
+- The web application provides an end-to-end predictive maintenance workflow including monitoring, prediction, scheduling, and alerts.
+- Continuous improvements and user feedback can further enhance system reliability and industrial adaptability.
+
+---
+
+## Repository Contents
+The repository contains:
+- Machine Learning Model Code
+- Backend APIs
+- Frontend Web Application
+- Documentation
+- Experimental Results
+
+---
+
+## Note
+Detailed implementation, documentation, and project results are available in the repository.  
+Contributions, suggestions, and feedback are always welcome.
